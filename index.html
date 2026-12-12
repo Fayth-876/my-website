@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Furniture Designs</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-image: url("images/bg.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      flex-direction: column;    /* Stacks buttons vertically */
+      justify-content: flex-end; /* Moves stack toward bottom */
+      align-items: center;       /* Centers stack left-to-right */
+      gap: 16px;                 /* Space between the two buttons */
+      padding-bottom: 60px;      /* Adjusts height from bottom edge */
+      box-sizing: border-box;
+    }
+
+    .btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 240px;
+      height: 48px;
+      border: 1.5px solid #ffffff;
+      color: #ffffff;
+      text-decoration: none;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 14px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .contact-button {
+      background-color: #000000;
+    }
+
+    .shop-button {
+      background-color: #b19cd9; /* Soft lavender matching your screenshot */
+    }
+  </style>
+</head>
+<body>
+
+  <a href="contact.html" class="btn contact-button">CONTACT US</a>
+  <a href="shop.html" class="btn shop-button">SHOP HERE</a>
+
+</body>
+</html>
